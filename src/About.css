@@ -1,0 +1,15 @@
+.about {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f8f9fa;
+}
+.about-box {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+.about-box h3 {
+  color: #007bff;
+  font-size: 28px;
+}

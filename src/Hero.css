@@ -1,0 +1,25 @@
+.hero{
+  text-align: center;
+  padding: 40px 15px;
+  background: #fff7e6;
+}
+.hero h1{
+  font-size: 28px;
+  color: #111;
+  line-height: 1.3;
+}
+.hero p{
+  color: #555;
+  margin: 12px 0;
+}
+.hero-btn{
+  background: orange;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+}
+.hero-small{
+  font-size: 13px;
+}

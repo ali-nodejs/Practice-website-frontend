@@ -1,0 +1,42 @@
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  background: #111 !important;
+  color: white !important;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.logo{
+  font-size: 18px;
+  color: white !important;
+  white-space: nowrap;
+  margin: 0;
+}
+.links{
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.links a{
+  color: white !important;
+  text-decoration: none;
+  font-size: 14px;
+}
+.book-btn{
+  background: orange;
+  color: black;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.menu-btn{
+  display: none;
+  font-size: 22px;
+  background: none;
+  color: white;
+  border: none;
+}
